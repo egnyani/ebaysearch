@@ -1,0 +1,1 @@
+"""DealRadar AI backend package."""
